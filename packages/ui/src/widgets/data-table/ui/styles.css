@@ -1,0 +1,26 @@
+.my-dt {
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+  color: #183247;
+}
+.my-dt table {
+  border-collapse: collapse;
+  margin-block: 0.75rem;
+}
+.my-dt th,
+.my-dt td {
+  border: 1px solid #bed0d9;
+  padding: 0.4rem 0.7rem;
+}
+.my-dt th {
+  background: #e8f2f6;
+}
+.my-dt button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.my-dt [role='alert'] {
+  color: #9c2636;
+}

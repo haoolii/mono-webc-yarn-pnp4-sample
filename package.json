@@ -1,0 +1,24 @@
+{
+  "name": "table-workspace",
+  "private": true,
+  "packageManager": "yarn@4.9.2",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "build:lib": "yarn workspace @my-library/ui build",
+    "build:react": "yarn workspace react-demo build",
+    "build:angular": "yarn workspace angular-demo build",
+    "build": "yarn build:lib && yarn build:react && yarn build:angular",
+    "test": "node scripts/browser-test.mjs",
+    "test:pack": "node scripts/pack.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.55.0",
+    "prettier": "3.6.2",
+    "typescript": "5.8.3"
+  }
+}

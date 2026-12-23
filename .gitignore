@@ -1,0 +1,7 @@
+.pnp.*
+.yarn/*
+!.yarn/sdks/
+dist/
+.angular/
+*.tgz
+node_modules/
